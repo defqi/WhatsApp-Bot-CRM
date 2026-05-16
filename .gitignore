@@ -1,0 +1,13 @@
+node_modules/
+.wwebjs/
+.wwebjs_personal_fresh/
+.wwebjs_cache/
+.DS_Store
+*.log
+qr.png
+user_memory.json
+asdef-data.json
+.env
+*.bak
+*.save
+tmp_*.png
