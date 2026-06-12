@@ -11,3 +11,9 @@ asdef-data.json
 *.bak
 *.save
 tmp_*.png
+chat_memory.json
+user_profiles.json
+crm_contacts.json
+*.sqlite
+*.db
+*.pem
